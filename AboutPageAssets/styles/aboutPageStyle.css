@@ -365,6 +365,11 @@ nav, .nav-item, .button, .caption, .metadata, small {
   margin-bottom: var(--space-s);
 }
 
+/* CV page only: degree list a step darker than --secondary-dark */
+#Griebler-James .card-venue {
+  color: #8E8396;
+}
+
 /* Abstract */
 .card-abstract {
   font-family: "Figtree", sans-serif;
